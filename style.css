@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("https://png.pngtree.com/thumb_back/fw800/background/20190415/pngtree-vector-background-of-blue-star-sky-night-sky-image_104470.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top center;
+}
+
+.weather-app {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-app .weather-box {
+    background-color: rgba(255, 255, 255, 0.141);
+    display: block;
+    width: 60vw;
+    color: white;
+    border-radius: 12px;
+    padding: 20px 10px;
+    height: 69vh;
+}
+
+.weather-box .heading h1 {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.weather-box .input-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-form input {
+    padding: 10px 77px 10px 21px;
+    width: 30vw;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    border-radius: 8px 0px 0px 8px;
+}
+
+.input-form button {
+    padding: 13px 14px 13px 14px;
+    border: none;
+    outline: none;
+    border-radius: 0px 8px 8px 0px;
+    background-color: #0bacec;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.weather-data {
+    display: none;
+}
+
+.weather-data .weather-temp h1 {
+    font-size: 6rem;
+}
+
+.weather-data .weather-temp {
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.weather-data .weather-temp p {
+    font-size: 19px;
+}
+
+.forcast-data {
+    display: grid;
+    grid-template-columns: 260px 260px 260px;
+    margin-top: 40px;
+    text-align: center;
+    background-color: #266cbb;
+    border-radius: 0px 0px 8px 8px;
+}
+
+
+.forcast-data h2 {
+    margin: 14px 0;
+}
+
+.forcast-data p {
+    font-size: 22px;
+}
+
+.forcast-data .weather-humidity {
+    border-right: 1px solid rgb(173, 171, 171);
+
+}
+
+.forcast-data .weather-speed {
+    border-right: 1px solid rgb(173, 171, 171);
+}
+
+.loader {
+    display: none;
+}
+
+@media (max-width:500px) {
+    .forcast-data {
+        display: grid;
+        grid-template-columns: 100px 100px 100px;
+
+    }
+}
+
+@media (max-width:370px) {
+    .input-form input {
+        width: 60vw;
+    }
+    .weather-app .weather-box {
+        width: 90vw;
+    }
+}
